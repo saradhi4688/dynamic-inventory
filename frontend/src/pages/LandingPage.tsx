@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
-import { Search, Upload, Settings, ArrowRight, Menu, X, Package, Truck, ShieldCheck, LayoutDashboard, BarChart3, AlertTriangle, CheckCircle2, TrendingUp, Layers, Boxes } from "lucide-react";
+import { Search, Upload, Settings, ArrowRight, Menu, X, Truck, LayoutDashboard, BarChart3, AlertTriangle, CheckCircle2, TrendingUp, Layers, Boxes } from "lucide-react";
 import { useState } from "react";
 
 // Apple Hello-style Animated Title

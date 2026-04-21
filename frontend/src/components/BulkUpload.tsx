@@ -1,5 +1,5 @@
 import { useState, useCallback, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import Papa from "papaparse";
 import { Upload, FileSpreadsheet, AlertCircle, Check, X, Loader2, ArrowRight, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -330,11 +330,6 @@ export function BulkUpload({ onUploadComplete }: { onUploadComplete?: () => void
       }
     }
     return fields;
-  };
-
-  // Get CSV columns that are already mapped
-  const getMappedCsvColumns = () => {
-    return fieldMappings.map((m) => m.csvColumn);
   };
 
   // Download sample CSV

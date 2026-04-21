@@ -63,14 +63,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         });
 
         if (response.ok) {
-          const data = await response.json();
-          // Fetch full user data
-          const userResponse = await fetch(`${API_URL}/auth/me`, {
-            headers: { Authorization: `Bearer ${storedToken}` },
-          });
-          if (userResponse.ok) {
-            // We'll get user from login response or separate endpoint
-          }
+          // Token is valid
           setToken(storedToken);
         } else {
           // Token invalid
