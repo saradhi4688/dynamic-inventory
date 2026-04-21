@@ -1,0 +1,27 @@
+{
+  "name": "dynamic-inventory-manager",
+  "version": "1.0.0",
+  "description": "Domain-agnostic enterprise SaaS inventory tool",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/papaparse": "^5.5.2",
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "@radix-ui/react-popover": "^1.1.15",
+    "@radix-ui/react-tabs": "^1.1.13",
+    "bcrypt": "^6.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "papaparse": "^5.5.3",
+    "pg-format": "^1.0.4",
+    "react-router-dom": "^7.14.1"
+  }
+}
